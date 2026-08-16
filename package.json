@@ -1,0 +1,16 @@
+{
+  "name": "create-minimalist-app",
+  "version": "1.0.0",
+  "description": "Scaffold a Next.js + TypeScript + Tailwind CSS project with the minimalist-frontend-design Claude skill pre-installed.",
+  "bin": {
+    "create-minimalist-app": "bin/create-minimalist-app.js"
+  },
+  "files": [
+    "bin",
+    "skill"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT"
+}
